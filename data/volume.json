@@ -1,0 +1,300 @@
+{
+  "weights": {
+    "post": 10,
+    "like": 3,
+    "comment": 5
+  },
+  "post_count": 10,
+  "total_likes": 37043,
+  "total_comments": 2774,
+  "volume_score": 125099,
+  "volume_breakdown": {
+    "by_posts": 100,
+    "by_likes": 111129,
+    "by_comments": 13870
+  },
+  "sentiment_distribution": {
+    "positive": 8,
+    "negative": 2
+  },
+  "average_sentiment_score": 0.47000000000000003,
+  "average_kfc_relevance": 0.9800000000000001,
+  "top_topics": [
+    [
+      "美食",
+      3
+    ],
+    [
+      "新品上市",
+      2
+    ],
+    [
+      "顧客服務",
+      2
+    ],
+    [
+      "肯德基優惠",
+      2
+    ],
+    [
+      "速食",
+      2
+    ],
+    [
+      "肯德基",
+      2
+    ],
+    [
+      "促銷優惠",
+      1
+    ],
+    [
+      "美食分享",
+      1
+    ],
+    [
+      "餐飲體驗",
+      1
+    ],
+    [
+      "客訴",
+      1
+    ],
+    [
+      "蛋撻",
+      1
+    ],
+    [
+      "APP會員",
+      1
+    ],
+    [
+      "家庭",
+      1
+    ],
+    [
+      "聚餐",
+      1
+    ],
+    [
+      "期間限定",
+      1
+    ]
+  ],
+  "top_products": [
+    [
+      "咔啦脆雞",
+      3
+    ],
+    [
+      "蛋撻",
+      3
+    ],
+    [
+      "薯條",
+      2
+    ],
+    [
+      "香脆雙星派對餐",
+      1
+    ],
+    [
+      "義式香草烤雞",
+      1
+    ],
+    [
+      "勁辣雞翅",
+      1
+    ],
+    [
+      "玉米濃湯",
+      1
+    ],
+    [
+      "全家餐桶",
+      1
+    ],
+    [
+      "青花椒紙包雞",
+      1
+    ],
+    [
+      "咔啦雞腿堡",
+      1
+    ],
+    [
+      "雞腿堡",
+      1
+    ],
+    [
+      "飲料",
+      1
+    ],
+    [
+      "勁辣雞腿堡",
+      1
+    ]
+  ],
+  "top_posts_by_volume": [
+    {
+      "shortcode": "DEMO008",
+      "url": "https://www.instagram.com/p/DEMO008/",
+      "owner": "kfctaiwan",
+      "timestamp": "2026-05-14T16:34:48.869476",
+      "source_hashtag": "肯德基",
+      "likes": 12450,
+      "comments": 873,
+      "post_volume": 41725,
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "kfc_relevance_score": 1.0,
+      "summary": "肯德基與迪士尼聯名推出限定杯，購買任一全餐即可加價99元收藏，共6款隨機出貨。集滿全套並打卡分享，還有機會抽中月卡！活動結合迪士尼IP，吸引消費者。",
+      "products_mentioned": "",
+      "topics": "肯德基, 迪士尼, 聯名, 集點活動, 限定商品"
+    },
+    {
+      "shortcode": "DEMO003",
+      "url": "https://www.instagram.com/p/DEMO003/",
+      "owner": "kfctaiwan",
+      "timestamp": "2026-05-15T16:34:48.869451",
+      "source_hashtag": "肯德基",
+      "likes": 6710,
+      "comments": 421,
+      "post_volume": 22245,
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "kfc_relevance_score": 1.0,
+      "summary": "肯德基台灣推出會員APP限定優惠，凡下載APP並購買六入蛋撻，即可免費獲得兩顆蛋撻。此活動主打APP會員專屬福利，鼓勵消費者下載並使用肯德基APP。",
+      "products_mentioned": "蛋撻",
+      "topics": "肯德基優惠, 蛋撻, APP會員"
+    },
+    {
+      "shortcode": "DEMO005",
+      "url": "https://www.instagram.com/p/DEMO005/",
+      "owner": "kfctaiwan",
+      "timestamp": "2026-05-13T16:34:48.869462",
+      "source_hashtag": "kfctaiwan",
+      "likes": 5430,
+      "comments": 268,
+      "post_volume": 17640,
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "kfc_relevance_score": 1.0,
+      "summary": "肯德基台灣推出期間限定的青花椒紙包雞，主打麻香四溢、皮脆多汁的口感，搭配獨家青花椒粉帶來麻爽體驗。在指定門市販售，售完為止，吸引顧客嚐鮮。",
+      "products_mentioned": "青花椒紙包雞",
+      "topics": "新品上市, 美食, 期間限定"
+    },
+    {
+      "shortcode": "DEMO001",
+      "url": "https://www.instagram.com/p/DEMO001/",
+      "owner": "kfctaiwan",
+      "timestamp": "2026-05-18T16:34:48.869426",
+      "source_hashtag": "肯德基",
+      "likes": 4820,
+      "comments": 312,
+      "post_volume": 16030,
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "kfc_relevance_score": 1.0,
+      "summary": "肯德基推出全新香脆雙星派對餐，包含咔啦脆雞和義式香草烤雞，特價$299。週末購買還加贈勁辣雞翅，適合與朋友分享。貼文以#肯德基 作為標籤。",
+      "products_mentioned": "香脆雙星派對餐, 咔啦脆雞, 義式香草烤雞, 勁辣雞翅",
+      "topics": "新品上市, 促銷優惠, 美食分享"
+    },
+    {
+      "shortcode": "DEMO010",
+      "url": "https://www.instagram.com/p/DEMO010/",
+      "owner": "taipei_lunchbox",
+      "timestamp": "2026-05-11T16:34:48.869485",
+      "source_hashtag": "kfc",
+      "likes": 3420,
+      "comments": 542,
+      "post_volume": 12980,
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "kfc_relevance_score": 0.8,
+      "summary": "這篇貼文比較了肯德基咔啦脆雞和麥當勞勁辣雞腿堡，作者表達了對咔啦脆雞的偏好，並邀請粉絲留言分享自己的選擇，是一篇美食評比文。",
+      "products_mentioned": "咔啦脆雞, 勁辣雞腿堡",
+      "topics": "美食評比, 速食, 炸雞"
+    },
+    {
+      "shortcode": "DEMO006",
+      "url": "https://www.instagram.com/p/DEMO006/",
+      "owner": "fitness_fang",
+      "timestamp": "2026-05-16T16:34:48.869466",
+      "source_hashtag": "肯德基",
+      "likes": 2310,
+      "comments": 134,
+      "post_volume": 7610,
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "kfc_relevance_score": 1.0,
+      "summary": "健身網紅分享增肌期偷吃肯德基咔啦雞腿堡的體驗，強調其蛋白質含量高且帶來滿足感。雖然減脂期會流口水，但訓練後享用一份是很棒的滋補。貼文使用了#肯德基標籤。",
+      "products_mentioned": "咔啦雞腿堡",
+      "topics": "健身飲食, 增肌, 肯德基, 美食"
+    },
+    {
+      "shortcode": "DEMO004",
+      "url": "https://www.instagram.com/p/DEMO004/",
+      "owner": "weekend_eats_tw",
+      "timestamp": "2026-05-19T16:34:48.869456",
+      "source_hashtag": "kfc",
+      "likes": 980,
+      "comments": 47,
+      "post_volume": 3185,
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "kfc_relevance_score": 1.0,
+      "summary": "週末家庭聚餐選擇肯德基全家餐桶，內含9塊咔啦脆雞、薯條和玉米濃湯，CP值高。貼文描述小朋友享用炸雞的快樂情景，並帶有#kfc標籤。",
+      "products_mentioned": "咔啦脆雞, 薯條, 玉米濃湯, 全家餐桶",
+      "topics": "美食, 家庭, 聚餐, 速食"
+    },
+    {
+      "shortcode": "DEMO009",
+      "url": "https://www.instagram.com/p/DEMO009/",
+      "owner": "student_food_blog",
+      "timestamp": "2026-05-12T16:34:48.869481",
+      "source_hashtag": "kfc",
+      "likes": 678,
+      "comments": 32,
+      "post_volume": 2204,
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "kfc_relevance_score": 1.0,
+      "summary": "學生美食部落客分享肯德基學生優惠午餐，只需89元即可享用雞腿堡、薯條和飲料，大讚是學生時代的小確幸。貼文使用了#肯德基標籤，並強調了優惠和平價。",
+      "products_mentioned": "雞腿堡, 薯條, 飲料",
+      "topics": "學生美食, 肯德基優惠, 平價午餐, 小確幸"
+    },
+    {
+      "shortcode": "DEMO002",
+      "url": "https://www.instagram.com/p/DEMO002/",
+      "owner": "foodie_taipei",
+      "timestamp": "2026-05-17T16:34:48.869444",
+      "source_hashtag": "肯德基",
+      "likes": 156,
+      "comments": 89,
+      "post_volume": 923,
+      "sentiment": "negative",
+      "sentiment_score": -0.8,
+      "kfc_relevance_score": 1.0,
+      "summary": "部落客foodie_taipei分享在肯德基不愉快的用餐經驗，提到排隊時間過長、蛋撻售罄，以及店員服務態度不佳，表達了對肯德基的失望，並希望總公司改善服務品質。",
+      "products_mentioned": "蛋撻",
+      "topics": "餐飲體驗, 顧客服務, 客訴"
+    },
+    {
+      "shortcode": "DEMO007",
+      "url": "https://www.instagram.com/p/DEMO007/",
+      "owner": "complaint_tw",
+      "timestamp": "2026-05-18T16:34:48.869471",
+      "source_hashtag": "肯德基",
+      "likes": 89,
+      "comments": 56,
+      "post_volume": 557,
+      "sentiment": "negative",
+      "sentiment_score": -0.7,
+      "kfc_relevance_score": 1.0,
+      "summary": "消費者抱怨肯德基外送漏送蛋撻，且客服電話等待時間過長無人接聽，對肯德基的服務品質表達不滿，希望問題能盡快獲得解決。",
+      "products_mentioned": "蛋撻",
+      "topics": "顧客服務, 外送問題, 餐點遺漏"
+    }
+  ]
+}

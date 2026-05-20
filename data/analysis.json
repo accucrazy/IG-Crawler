@@ -1,0 +1,316 @@
+[
+  {
+    "summary": "肯德基推出全新香脆雙星派對餐，包含咔啦脆雞和義式香草烤雞，特價$299。週末購買還加贈勁辣雞翅，適合與朋友分享。貼文以#肯德基 作為標籤。",
+    "topics": [
+      "新品上市",
+      "促銷優惠",
+      "美食分享"
+    ],
+    "products_mentioned": [
+      "香脆雙星派對餐",
+      "咔啦脆雞",
+      "義式香草烤雞",
+      "勁辣雞翅"
+    ],
+    "visual_description": "（假設圖片為）多人圍繞著擺滿肯德基炸雞、烤雞和飲料的桌子，畫面色彩鮮豔，營造歡樂的聚餐氣氛。重點突出咔啦脆雞和義式香草烤雞。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "sentiment_reason": "內文使用「全新」、「雙享受」、「快揪好友一起來分享」等詞語，呈現正向積極的語氣。",
+    "engagement_hooks": [
+      "新品上市",
+      "限時優惠",
+      "揪好友分享",
+      "週末加贈"
+    ],
+    "marketing_value": "透過套餐組合和限時優惠，吸引消費者購買，並鼓勵社群分享，有助於提升肯德基的品牌形象和銷售額。",
+    "shortcode": "DEMO001",
+    "url": "https://www.instagram.com/p/DEMO001/",
+    "owner_username": "kfctaiwan",
+    "likes": 4820,
+    "comments": 312,
+    "timestamp": "2026-05-18T16:34:48.869426",
+    "source_hashtag": "肯德基"
+  },
+  {
+    "summary": "部落客foodie_taipei分享在肯德基不愉快的用餐經驗，提到排隊時間過長、蛋撻售罄，以及店員服務態度不佳，表達了對肯德基的失望，並希望總公司改善服務品質。",
+    "topics": [
+      "餐飲體驗",
+      "顧客服務",
+      "客訴"
+    ],
+    "products_mentioned": [
+      "蛋撻"
+    ],
+    "visual_description": "無法得知具體圖片/影片內容，可能為肯德基店面或食物照片。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "negative",
+    "sentiment_score": -0.8,
+    "sentiment_reason": "貼文中使用「排了快40分鐘😡」、「賣完」、「店員態度也很差」、「真的很失望」等負面詞語，表達對肯德基的不滿。",
+    "engagement_hooks": [
+      "你也有過類似在肯德基不愉快的經驗嗎？",
+      "你覺得肯德基的服務品質如何？",
+      "對肯德基的服務品質有什麼建議？"
+    ],
+    "marketing_value": "這則貼文為負面評價，可能損害肯德基的品牌形象，提醒肯德基應重視顧客服務，並積極處理客訴。",
+    "shortcode": "DEMO002",
+    "url": "https://www.instagram.com/p/DEMO002/",
+    "owner_username": "foodie_taipei",
+    "likes": 156,
+    "comments": 89,
+    "timestamp": "2026-05-17T16:34:48.869444",
+    "source_hashtag": "肯德基"
+  },
+  {
+    "summary": "肯德基台灣推出會員APP限定優惠，凡下載APP並購買六入蛋撻，即可免費獲得兩顆蛋撻。此活動主打APP會員專屬福利，鼓勵消費者下載並使用肯德基APP。",
+    "topics": [
+      "肯德基優惠",
+      "蛋撻",
+      "APP會員"
+    ],
+    "products_mentioned": [
+      "蛋撻"
+    ],
+    "visual_description": "未提供圖片/影片資訊，因此無法描述。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "sentiment_reason": "「買6送2」屬於優惠活動，容易引起正面情緒，文字中也強調「會員專屬」，提升尊榮感。",
+    "engagement_hooks": [
+      "詢問大家是否喜歡肯德基蛋撻",
+      "詢問大家是否已經下載肯德基APP",
+      "分享自己如何搭配肯德基蛋撻"
+    ],
+    "marketing_value": "此貼文透過APP會員優惠，有效推廣肯德基APP，提升用戶黏著度，並刺激蛋撻銷量，具有相當高的行銷價值。",
+    "shortcode": "DEMO003",
+    "url": "https://www.instagram.com/p/DEMO003/",
+    "owner_username": "kfctaiwan",
+    "likes": 6710,
+    "comments": 421,
+    "timestamp": "2026-05-15T16:34:48.869451",
+    "source_hashtag": "肯德基"
+  },
+  {
+    "summary": "週末家庭聚餐選擇肯德基全家餐桶，內含9塊咔啦脆雞、薯條和玉米濃湯，CP值高。貼文描述小朋友享用炸雞的快樂情景，並帶有#kfc標籤。",
+    "topics": [
+      "美食",
+      "家庭",
+      "聚餐",
+      "速食"
+    ],
+    "products_mentioned": [
+      "咔啦脆雞",
+      "薯條",
+      "玉米濃湯",
+      "全家餐桶"
+    ],
+    "visual_description": "圖片/影片：未提供。假設圖片為一家人圍繞著肯德基全家餐桶，小朋友開心地吃著炸雞。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "sentiment_reason": "貼文中使用了「CP值超高」、「嘴角笑開花」等詞語，表達了對肯德基全家餐的喜愛和滿足。",
+    "engagement_hooks": [
+      "分享你最愛的肯德基餐點",
+      "你家聚餐都吃什麼？",
+      "Tag 你想一起吃肯德基的朋友"
+    ],
+    "marketing_value": "強化肯德基作為家庭聚餐首選的形象，利用高CP值和美味餐點吸引消費者，尤其能觸及有小孩的家庭客群。",
+    "shortcode": "DEMO004",
+    "url": "https://www.instagram.com/p/DEMO004/",
+    "owner_username": "weekend_eats_tw",
+    "likes": 980,
+    "comments": 47,
+    "timestamp": "2026-05-19T16:34:48.869456",
+    "source_hashtag": "kfc"
+  },
+  {
+    "summary": "肯德基台灣推出期間限定的青花椒紙包雞，主打麻香四溢、皮脆多汁的口感，搭配獨家青花椒粉帶來麻爽體驗。在指定門市販售，售完為止，吸引顧客嚐鮮。",
+    "topics": [
+      "新品上市",
+      "美食",
+      "期間限定"
+    ],
+    "products_mentioned": [
+      "青花椒紙包雞"
+    ],
+    "visual_description": "（假設圖片/影片為青花椒紙包雞的特寫）展示金黃酥脆的紙包雞，可能搭配青花椒粉，呈現誘人的色澤和香氣。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "sentiment_reason": "內文使用「麻香四溢」、「皮脆多汁」、「麻爽體驗」等詞語，表達對產品的正面評價。",
+    "engagement_hooks": [
+      "新品上市，吸引嚐鮮",
+      "期間限定，製造稀缺感",
+      "詢問顧客對青花椒口味的喜好"
+    ],
+    "marketing_value": "透過期間限定新品，吸引顧客到店體驗，提升品牌話題性和銷售額。青花椒口味符合部分消費者喜好，有助於擴大客群。",
+    "shortcode": "DEMO005",
+    "url": "https://www.instagram.com/p/DEMO005/",
+    "owner_username": "kfctaiwan",
+    "likes": 5430,
+    "comments": 268,
+    "timestamp": "2026-05-13T16:34:48.869462",
+    "source_hashtag": "kfctaiwan"
+  },
+  {
+    "summary": "健身網紅分享增肌期偷吃肯德基咔啦雞腿堡的體驗，強調其蛋白質含量高且帶來滿足感。雖然減脂期會流口水，但訓練後享用一份是很棒的滋補。貼文使用了#肯德基標籤。",
+    "topics": [
+      "健身飲食",
+      "增肌",
+      "肯德基",
+      "美食"
+    ],
+    "products_mentioned": [
+      "咔啦雞腿堡"
+    ],
+    "visual_description": "（假設圖片為網紅手持咔啦雞腿堡，背景為健身房或居家環境）圖片可能顯示一份咔啦雞腿堡，由健身網紅手持，背景可能是健身房器材或居家健身環境。整體構圖強調食物的美味和健身的健康形象。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "sentiment_reason": "貼文整體表達了對咔啦雞腿堡的喜愛和滿足，「蛋白質爆表還超滿足」、「真的很滋補」等詞語都帶有正向情感。",
+    "engagement_hooks": [
+      "你增肌期也會偷吃速食嗎？",
+      "訓練後你會吃什麼補充蛋白質？",
+      "咔啦雞腿堡是你健身餐的選擇嗎？"
+    ],
+    "marketing_value": "藉由健身網紅的分享，將肯德基的咔啦雞腿堡與增肌、健身飲食連結，有助於提升產品在特定族群中的形象和吸引力。尤其點出蛋白質含量，更能打動健身族群。",
+    "shortcode": "DEMO006",
+    "url": "https://www.instagram.com/p/DEMO006/",
+    "owner_username": "fitness_fang",
+    "likes": 2310,
+    "comments": 134,
+    "timestamp": "2026-05-16T16:34:48.869466",
+    "source_hashtag": "肯德基"
+  },
+  {
+    "summary": "消費者抱怨肯德基外送漏送蛋撻，且客服電話等待時間過長無人接聽，對肯德基的服務品質表達不滿，希望問題能盡快獲得解決。",
+    "topics": [
+      "顧客服務",
+      "外送問題",
+      "餐點遺漏"
+    ],
+    "products_mentioned": [
+      "蛋撻"
+    ],
+    "visual_description": "未提供圖片/影片，無法描述。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "negative",
+    "sentiment_score": -0.7,
+    "sentiment_reason": "貼文內容明確表達不滿：「漏了一份蛋撻」、「等了半小時都沒人接...這服務真的有點糟」。",
+    "engagement_hooks": [
+      "對肯德基外送服務的經驗分享",
+      "客服等待時間的討論",
+      "餐點遺漏的補償"
+    ],
+    "marketing_value": "此貼文為負面評價，可能損害肯德基品牌形象，需積極回應並解決問題以挽回消費者信心。",
+    "shortcode": "DEMO007",
+    "url": "https://www.instagram.com/p/DEMO007/",
+    "owner_username": "complaint_tw",
+    "likes": 89,
+    "comments": 56,
+    "timestamp": "2026-05-18T16:34:48.869471",
+    "source_hashtag": "肯德基"
+  },
+  {
+    "summary": "肯德基與迪士尼聯名推出限定杯，購買任一全餐即可加價99元收藏，共6款隨機出貨。集滿全套並打卡分享，還有機會抽中月卡！活動結合迪士尼IP，吸引消費者。",
+    "topics": [
+      "肯德基",
+      "迪士尼",
+      "聯名",
+      "集點活動",
+      "限定商品"
+    ],
+    "products_mentioned": [],
+    "visual_description": "（假設圖片/影片內容）畫面應包含肯德基全餐、六款不同的迪士尼聯名杯，以及活動宣傳視覺，可能有人物展示或開箱。整體構圖明亮活潑，強調聯名主題。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "sentiment_reason": "貼文使用「🎉」表情符號，並提到「聯名」、「限定」、「收藏」、「抽月卡」等字眼，整體營造興奮和期待的氛圍。",
+    "engagement_hooks": [
+      "集滿全套打卡分享抽月卡",
+      "迪士尼聯名",
+      "限定杯",
+      "加價購"
+    ],
+    "marketing_value": "透過與迪士尼的聯名，肯德基成功吸引了更廣泛的客群，特別是親子族群和迪士尼粉絲。集點活動有效刺激消費，並鼓勵使用者在社群媒體上分享，擴大宣傳效果。",
+    "shortcode": "DEMO008",
+    "url": "https://www.instagram.com/p/DEMO008/",
+    "owner_username": "kfctaiwan",
+    "likes": 12450,
+    "comments": 873,
+    "timestamp": "2026-05-14T16:34:48.869476",
+    "source_hashtag": "肯德基"
+  },
+  {
+    "summary": "學生美食部落客分享肯德基學生優惠午餐，只需89元即可享用雞腿堡、薯條和飲料，大讚是學生時代的小確幸。貼文使用了#肯德基標籤，並強調了優惠和平價。",
+    "topics": [
+      "學生美食",
+      "肯德基優惠",
+      "平價午餐",
+      "小確幸"
+    ],
+    "products_mentioned": [
+      "雞腿堡",
+      "薯條",
+      "飲料"
+    ],
+    "visual_description": "貼文圖片或影片展示了肯德基的學生優惠套餐，包含雞腿堡、薯條和飲料。可能是擺放在桌上或拿在手中的樣子。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 1.0,
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "sentiment_reason": "貼文使用了「划算」、「小確幸」等正向詞語，表達了對肯德基學生優惠餐的喜愛。",
+    "engagement_hooks": [
+      "詢問其他學生的優惠午餐選擇",
+      "分享自己的學生時代肯德基回憶",
+      "討論肯德基的CP值"
+    ],
+    "marketing_value": "透過學生部落客的分享，能有效宣傳肯德基的學生優惠，吸引更多學生客群。正面的評價有助於提升品牌形象。",
+    "shortcode": "DEMO009",
+    "url": "https://www.instagram.com/p/DEMO009/",
+    "owner_username": "student_food_blog",
+    "likes": 678,
+    "comments": 32,
+    "timestamp": "2026-05-12T16:34:48.869481",
+    "source_hashtag": "kfc"
+  },
+  {
+    "summary": "這篇貼文比較了肯德基咔啦脆雞和麥當勞勁辣雞腿堡，作者表達了對咔啦脆雞的偏好，並邀請粉絲留言分享自己的選擇，是一篇美食評比文。",
+    "topics": [
+      "美食評比",
+      "速食",
+      "炸雞"
+    ],
+    "products_mentioned": [
+      "咔啦脆雞",
+      "勁辣雞腿堡"
+    ],
+    "visual_description": "貼文的圖片/影片應展示了肯德基咔啦脆雞和麥當勞勁辣雞腿堡的實物，可能有擺盤或食用情境，也可能只是單純的產品照片。",
+    "is_kfc_related": true,
+    "kfc_relevance_score": 0.8,
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "sentiment_reason": "作者表達對肯德基產品的喜愛：「個人投咔啦脆雞一票，皮真的更脆！」",
+    "engagement_hooks": [
+      "你選誰？",
+      "留言告訴我",
+      "炸雞選擇"
+    ],
+    "marketing_value": "透過比較自家產品與競爭對手的產品，吸引消費者目光並提升品牌討論度，能有效提升肯德基咔啦脆雞的聲量。",
+    "shortcode": "DEMO010",
+    "url": "https://www.instagram.com/p/DEMO010/",
+    "owner_username": "taipei_lunchbox",
+    "likes": 3420,
+    "comments": 542,
+    "timestamp": "2026-05-11T16:34:48.869485",
+    "source_hashtag": "kfc"
+  }
+]

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# venv
+.venv/
+venv/
+env/
+
+# 環境機密
+.env
+.env.local
+*.session
+*.session-*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Instaloader 副產物（若直接在專案目錄登入產生）
+session-*
+*.session.json
