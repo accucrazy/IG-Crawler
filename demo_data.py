@@ -211,10 +211,7 @@ def write_demo() -> list[dict[str, Any]]:
         else:
             p.setdefault("source_type", "hashtag")
             p.setdefault("source_value", p.get("source_hashtag") or "肯德基")
-        p.setdefault(
-            "display_url",
-            f"https://picsum.photos/seed/{p['shortcode']}/600/600",
-        )
+        p.setdefault("display_url", None)
         p.setdefault("video_url", None)
         p.setdefault("sidecar_urls", [])
         posts.append(p)

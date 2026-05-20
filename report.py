@@ -127,14 +127,18 @@ button.reset:hover{background:var(--line)}
 .card .top{display:flex;justify-content:space-between;align-items:center;
   padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--fg-soft)}
 .card .top .author{color:var(--fg);font-weight:500}
-.card .media{position:relative;aspect-ratio:1/1;background:var(--panel2);
-  overflow:hidden;display:flex;align-items:center;justify-content:center}
+.card .media{position:relative;aspect-ratio:16/10;background:var(--panel2);
+  overflow:hidden;display:flex;align-items:center;justify-content:center;
+  border-bottom:1px solid var(--line)}
 .card .media img{width:100%;height:100%;object-fit:cover;display:block}
 .card .media .placeholder{position:absolute;inset:0;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;gap:6px;color:var(--fg-soft);
-  background:linear-gradient(0deg,rgba(0,0,0,0),rgba(0,0,0,0)),var(--panel2)}
-.card .media .placeholder .ph-tag{font-size:11px;color:var(--fg-mute);letter-spacing:0.05em}
-.card .media .placeholder .ph-name{font-size:18px;font-weight:600;color:var(--fg)}
+  align-items:center;justify-content:center;gap:8px;color:var(--fg-soft);
+  background:repeating-linear-gradient(45deg,var(--panel2) 0,var(--panel2) 14px,#1a1c20 14px,#1a1c20 15px)}
+.card .media .placeholder .ph-type{font-size:10px;color:var(--fg-mute);letter-spacing:0.18em;
+  text-transform:uppercase;font-weight:600}
+.card .media .placeholder .ph-name{font-size:14px;color:var(--fg);font-weight:500}
+.card .media .placeholder .ph-meta{font-size:11px;color:var(--fg-mute);
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .card .media .play-badge{position:absolute;top:8px;right:8px;
   background:rgba(0,0,0,0.55);color:#fff;font-size:11px;padding:2px 8px;border-radius:11px}
 .card .body{padding:12px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
@@ -429,23 +433,23 @@ a.permalink-btn:hover{background:#7eb6ed}
     const author = escapeHtml(p.owner_username||'kfc');
     const date = p.dateKey || '';
     const typeLabel = p.is_video?'VIDEO':'IMAGE';
-    const placeholder = `<div class="placeholder">
-      <div class="ph-tag">${typeLabel} · ${date}</div>
+    const placeholderInner = `
+      <div class="ph-type">${typeLabel}${date?(' · '+date):''}</div>
       <div class="ph-name">@${author}</div>
-      <div class="ph-tag">無法載入圖片</div>
-    </div>`;
+      <div class="ph-meta">${escapeHtml(p.shortcode||'')}</div>
+    `;
     const playBadge = p.is_video ? `<div class="play-badge">▶ 影片</div>` : '';
-    let imgTag = '';
     const fallbackJs = "this.style.display='none';this.nextElementSibling.style.display='flex';";
+    let imgTag = '';
     if(p.thumb){
       imgTag = `<img src="${p.thumb}" alt="${author}" loading="lazy" onerror="${fallbackJs}" />`;
     } else if(p.display_url){
       imgTag = `<img src="${escapeHtml(p.display_url)}" alt="${author}" loading="lazy" referrerpolicy="no-referrer" onerror="${fallbackJs}" />`;
     }
     if(!imgTag){
-      return `<div class="media">${placeholder.replace('class="placeholder"', 'class="placeholder" style="display:flex"')}${playBadge}</div>`;
+      return `<div class="media"><div class="placeholder">${placeholderInner}</div>${playBadge}</div>`;
     }
-    return `<div class="media">${imgTag}<div class="placeholder" style="display:none">${placeholder.replace(/^<div class="placeholder">|<\/div>$/g,'')}</div>${playBadge}</div>`;
+    return `<div class="media">${imgTag}<div class="placeholder" style="display:none">${placeholderInner}</div>${playBadge}</div>`;
   }
 
   function renderCard(p){
